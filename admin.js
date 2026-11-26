@@ -107,7 +107,7 @@ async function refresh() {
       await change("extend", Number(input));
     });
     action(controls, "فك الربط", Boolean(account.bound_at), async () => {
-      if (confirm("فك ربط التلفزيون لحساب " + account.username + "؟")) await change("unbind");
+      if (confirm("فك ربط الجهاز لحساب " + account.username + "؟")) await change("unbind");
     });
   }
 }
@@ -137,7 +137,7 @@ $("#create").addEventListener("submit", event => {
     await api("/functions/v1/frragex-create-account", body);
     form.reset();
     await refresh();
-    status("تم إنشاء " + body.username + ". استخدم بياناته على التلفزيون.");
+    status("تم إنشاء " + body.username + ". استخدم بياناته على تلفزيون أو كمبيوتر واحد.");
   });
 });
 $("#refresh").onclick = () => run(async () => { await refresh(); status("تم تحديث الحسابات."); });

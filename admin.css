@@ -21,3 +21,5 @@ button:disabled { opacity:.5; cursor:default; }
 table { width:100%; border-collapse:collapse; white-space:nowrap; text-align:right; }
 td,th { padding:.6rem; border-bottom:1px solid #2c4554; }
 td button { margin:.15rem; font-size:.9rem; }
+
+.downloads a { color:#8eebff; }
